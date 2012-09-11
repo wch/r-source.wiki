@@ -1,6 +1,9 @@
-# Cloning the Github mirror onto your local
+*****
 
-Cloning it is the same as any other git repository.
+# Setup instructions
+
+Cloning this repository is the same as any with other git repository.
+
 ```
 git clone https://github.com/wch/r-source.git
 cd r-source
