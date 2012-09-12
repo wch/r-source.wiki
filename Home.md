@@ -9,13 +9,13 @@ git clone https://github.com/wch/r-source.git
 cd r-source
 ```
 
-These are some useful commands on your mirror clone:
+These are some useful commands on your local clone of the repository:
 
 ```R
 git branch -a                     # Show all branches (including remote branches)
 git checkout origin/R-2-15-branch # Checkout a branch
 git checkout origin/tags/R-2-15-1 # Checkout a tag (this is how svn tags are represented)
-git checkout trunk                # 'trunk' is the only local branch; it tracks mirror/trunk
+git checkout trunk                # 'trunk' is the only local branch; it tracks origin/trunk
 
 # To get changes - just do the usual:
 git pull
@@ -24,10 +24,10 @@ git pull
 git fetch
 ```
 
-# Configuring a git clone as a fetch mirror
+# Configuring a git clone to fetch from svn repository
 
 
-A clone of this git repository can also be configured to get changes from the R svn repository. This might be useful if you want to get the latest changes to svn that haven't yet been pushed to Github (this repository is updated once per hour).
+Clones of this git repository can also be configured to get changes from the main R svn repository. This might be useful if you want to get the latest changes to svn that haven't yet been pushed to Github (this repository is updated once per hour).
 
 ```R
 # Set it up with svn.
