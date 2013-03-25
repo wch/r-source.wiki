@@ -82,6 +82,7 @@ git svn init --prefix=origin/ -s https://svn.r-project.org/R/
 git svn fetch
 
 # This does the same as a fetch, but also updates the current checked-out
-# files to the latest revision on the branch.
+# files to the latest revision on the branch. Unlike a fetch, it won't add
+# new branches from svn to the git repository.
 git svn rebase
 ```
