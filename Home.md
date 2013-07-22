@@ -52,7 +52,7 @@ To work around this, add these commands between `./configure` and `make`:
 echo -n 'Revision: ' > SVN-REVISION
 git log --format=%B -n 1 \
   | grep "^git-svn-id"    \
-  | sed -E 's/^git-svn-id: https:\/\/svn.r-project.org\/R\/trunk@([0-9]+).*$/\1/' \
+  | sed -E 's/^git-svn-id: https:\/\/svn.r-project.org\/R\/trunk@([0-9]+).*$/\\1/' \
   >> SVN-REVISION
 echo -n 'Last Changed Date: ' >>  SVN-REVISION
 git log -1 --pretty=format:"%ad" --date=iso | cut -d' ' -f1 >> SVN-REVISION
