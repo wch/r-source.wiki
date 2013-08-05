@@ -36,6 +36,9 @@ git fetch
 Normally, you would do something like this to build R from source:
 
 ```R
+# Download recommended packages
+tools/rsync-recommended
+
 ./configure
 make
 ```
@@ -45,6 +48,9 @@ However, as of revision [62183](https://github.com/wch/r-source/commit/4f13e5325
 To work around this, add these commands between `./configure` and `make`:
 
 ```R
+# Download recommended packages
+tools/rsync-recommended
+
 ./configure
 
 (cd doc/manual && make front-matter html-non-svn)
