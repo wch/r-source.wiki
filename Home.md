@@ -92,3 +92,7 @@ git svn fetch
 # new branches from svn to the git repository.
 git svn rebase
 ```
+
+## Other mirrors
+
+There is another r-source repository on GitHub, which has one commit per R release. This can be useful if you're just interested in seeing the changes between versions: https://github.com/SurajGupta/r-source 
