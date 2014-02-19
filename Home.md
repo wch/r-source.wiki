@@ -70,7 +70,7 @@ make
 
 ## Build instructions for specific platforms
 
-* [[Ubuntu]]
+* [Ubuntu](Ubuntu-build-instructions)
 
 ## Configuring a git clone to fetch from svn repository
 
