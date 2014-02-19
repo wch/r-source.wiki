@@ -2,14 +2,14 @@
 
 Cloning this repository is the same as any with other git repository.
 
-```R
+```sh
 git clone https://github.com/wch/r-source.git
 cd r-source
 ```
 
 To clone the repository without fetching the entire history of the project, you can do a shallow clone, with:
 
-```R
+```sh
 # Get just the last commit
 git clone https://github.com/wch/r-source.git --depth 1
 ```
@@ -17,7 +17,7 @@ git clone https://github.com/wch/r-source.git --depth 1
 
 These are some useful commands on your local clone of the repository:
 
-```R
+```sh
 git branch -a                     # Show all branches (including remote branches)
 git checkout origin/R-2-15-branch # Checkout a branch
 git checkout origin/tags/R-2-15-1 # Checkout a tag (this is how svn tags are represented)
@@ -35,7 +35,7 @@ git fetch
 
 Normally, you would do something like this to build R from source:
 
-```R
+```sh
 # Download recommended packages
 tools/rsync-recommended
 
@@ -47,7 +47,7 @@ However, as of revision [62183](https://github.com/wch/r-source/commit/4f13e5325
 
 To work around this, add these commands between `./configure` and `make`:
 
-```R
+```sh
 # Download recommended packages
 tools/rsync-recommended
 
@@ -68,8 +68,9 @@ make
 
 (This is kind of a hack -- there may well be a better method.)
 
-If you are running Ubuntu Linux and want to install the development version of R alongside your normal R installation, see the [instructions](http://www.personal.psu.edu/mar36/blogs/the_ubuntu_r_blog/2012/08/installing-the-development-version-of-r-on-ubuntu-alongside-the-current-version-of-r.html) on Michael Rutter's blog.
+## Build instructions for specific platforms
 
+* [[Ubuntu]]
 
 ## Configuring a git clone to fetch from svn repository
 
@@ -96,3 +97,7 @@ git svn rebase
 ## Other mirrors
 
 There is another r-source repository on GitHub, which has one commit per R release. This can be useful if you're just interested in seeing the changes between versions: https://github.com/SurajGupta/r-source 
+
+
+
+# Build 
