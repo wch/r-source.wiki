@@ -9,7 +9,7 @@ First, make sure the needed packages are installed:
 
 ```sh
 sudo apt-get build-dep r-base
-sudo apt-get install subversion ccache texlive texlive-fonts-extra
+sudo apt-get install subversion ccache texlive texlive-fonts-extra texlive-latex-extra
 ```
 
 
