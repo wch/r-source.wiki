@@ -22,6 +22,16 @@ git branch -a                     # Show all branches (including remote branches
 git checkout origin/R-2-15-branch # Checkout a branch
 git checkout origin/tags/R-2-15-1 # Checkout a tag (this is how svn tags are represented)
 git checkout trunk                # 'trunk' is the only local branch; it tracks origin/trunk
+```
+
+To get changes, you may need to clean built files from your local checkout before pulling:
+
+```R
+# You can do either of the following to clean up:
+# `make distclean` must be run after ./configure has been run.
+# `git clean -f` is more aggressive in removing files.
+make distclean
+git clean -f
 
 # To get changes - just do the usual:
 git pull
