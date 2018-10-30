@@ -35,13 +35,11 @@ R can't be built from a bare git repository because it needs SVN information. Yo
 git svn init --prefix=origin/ -s https://svn.r-project.org/R/
 ```
 
-Git-SVN repositories work a little differently than normal git repos because SVN has no support for non-linear history. To work around this, git-svn commands avoid any pulling or merging. The main command to know about is `git svn rebase` which fetches from `wch` new revisions for the current branch (typically trunk), and rebase any unpushed commits on top of it[^1]. In normal workflows, we don't have any unpushed commits on `trunk`, so the net effect of rebasing is to set our local `trunk` branch to point to the latest revisions fetched from `wch`:
+Git-SVN repositories work a little differently than normal git repos because SVN has no support for non-linear history. To work around this, git-svn commands avoid any pulling or merging. The main command to know about is `git svn rebase` which fetches from `wch` new revisions for the current branch (typically trunk), and rebase any unpushed commits on top of it. In normal workflows, we don't have any unpushed commits on `trunk`, so the net effect of rebasing is to set our local `trunk` branch to point to the latest revisions fetched from `wch`:
 
 ```sh
 git svn rebase
 ```
-
-[^1]: In other words, this is equivalent to `git pull --rebase`, or `git pull --ff-only` on a clean directory.
 
 Check that git-svn is correctly initialised:
 
