@@ -14,6 +14,8 @@ To clone the repository without fetching the entire history of the project, you 
 git clone https://github.com/wch/r-source.git --depth 1
 ```
 
+Shallow clones are quick, but it is often useful to clone the full history locally. This allows you to search the history, blame, etc.
+
 These are some useful commands on your local clone of the repository:
 
 ```sh
