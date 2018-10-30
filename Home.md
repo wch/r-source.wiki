@@ -59,6 +59,8 @@ To fetch for all branches, remove `--parent`. The first time will take a long ti
 git svn fetch
 ```
 
+**Important**: Once you've initialised git-svn, never use `git pull` again, or you will cause trouble to your repo. Always use `git svn rebase`. If you see "Unable to determine upstream SVN information from working tree history", that's probably because you've used `git pull`.
+
 
 ## Building R from source
 
