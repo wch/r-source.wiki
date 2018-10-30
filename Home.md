@@ -55,7 +55,7 @@ Rebasing automatically fetches revisions for the current branch, which you can d
 git svn fetch --parent
 ```
 
-To fetch for all branches, remove `--parent`. The first time will take a long time because it needs to build the mappings from SVN revisions to git SHA-1's for all SVN branches and tags. Also, this command fetches all unfetched branches and thus will take an even longer time if you've cloned with `--depth=1` (unless you've also passed `--no-single-branch` to `git clone`):
+To fetch for all branches, remove `--parent`. The first time will take a long time because it needs to build the mappings from SVN revisions to git hashes for all SVN branches and tags. Also, this command fetches all unfetched branches and thus will take an even longer time if you've cloned with `--depth=1` (unless you've also passed `--no-single-branch` to `git clone`):
 
 ```sh
 git svn fetch
@@ -84,6 +84,8 @@ echo "build/" >> .git/info/exclude
 cd build
 ../configure && make all && make install
 ```
+
+Every subsequent actions take place inside the build directory. For instance, `make check-devel` inside `build/tests/` to run the tests, `make` inside `build/src/main` to recompile changes to .c files, etc.
 
 
 ## Build instructions for specific platforms
