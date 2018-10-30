@@ -84,6 +84,8 @@ cd build
 
 ## Build instructions for specific platforms
 
+* [macOS](macOS-build-instructions)
+
 * [Ubuntu](Ubuntu-build-instructions)
 
 
