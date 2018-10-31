@@ -32,4 +32,18 @@ See `tests/README`.
 
 The simplest way is to create them from git commits or git branches. Send a pull request or branch to your github's mirror repo and append `.patch` to a PR or commit URL. In case of a branch, all commits are folded in a single patch.
 
-Create a bugzilla report with a reprex if there isn't one already, and attach the patch. Click on "Show Advanced Fields" to reveal the "Content Type" checkbox and declare the attachment is a patch. This way the patch is properly formatted in the bug report.
+To do this manually, use `git format-patch`. When given one argument (a revision), it creates patches for each commit from that revision to the current head:
+
+```sh
+git checkout mypatch
+git format-patch trunk
+```
+
+Squash the commits together beforehand if you'd like to create a single patch.
+
+
+## Submitting
+
+If the patch is trivial (fixes a bug, implements a small feature that was already discussed), create a bugzilla report with a reprex if there isn't one already. Attach the patch, click on "Show Advanced Fields" to reveal the "Content Type" checkbox and declare the attachment is a patch. This way the patch is properly formatted in the bug report.
+
+If the patch introduces a new feature or change the API, it's probably better to discuss it first on r-devel or with the relevant R core maintainer.
